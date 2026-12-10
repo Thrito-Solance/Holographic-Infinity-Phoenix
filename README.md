@@ -1,4 +1,4 @@
-# Holographic Infinity Phoenix (HIP)
+HIP
 
 HIP is an experimental Rust workspace for exploring bounded modular
 arithmetic, weighted-graph operators, and asynchronous message passing. The
